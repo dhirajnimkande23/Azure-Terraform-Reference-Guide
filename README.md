@@ -8,7 +8,7 @@ Here’s the full structured reference:
 
 # 🌩️ **Terraform + Azure — Ultimate Reference Guide (2025 Edition)**
 
-**Author:** Atul Kamble | Cloud Solutions Architect
+**Author:** Dhiraj Nimkande
 **Tools:** Terraform | Azure CLI | AzureRM Provider
 
 ---
